@@ -293,5 +293,5 @@ testing = ["process-tests", "pytest-xdist", "virtualenv"]
 
 [metadata]
 lock-version = "2.1"
-python-versions = ">=3.12,<3.15"
-content-hash = "25f415159789485278e0cde085185e6a5c3f1b621e6022050d1bd0f2a59036de"
+python-versions = ">=3.12,<3.16"
+content-hash = "4d0f9c038ca40930d7857b1225c10c186a52ebd8bd53a9da64ccaba2d6921e74"

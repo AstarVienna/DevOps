@@ -30,16 +30,16 @@ jobs:
         # IMPORTANT: When updating these, also update above!!
         python-version: ${{ fromJSON(inputs.python-versions || '["3.12", "3.14"]') }}
         experimental: [false]
-        # include:
-        #   - os: ubuntu-latest
-        #     python-version: '3.15'
-        #     experimental: true
+        include:
+          - os: ubuntu-latest
+            python-version: '3.15'
+            experimental: true
         #   - os: macos-latest
         #     python-version: '3.15'
         #     experimental: true
-        #   - os: windows-latest
-        #     python-version: '3.15'
-        #     experimental: true
+          - os: windows-latest
+            python-version: '3.15'
+            experimental: true
 
     steps:
       - uses: actions/checkout@v7
