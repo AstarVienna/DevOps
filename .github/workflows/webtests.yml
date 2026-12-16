@@ -34,7 +34,7 @@ jobs:
 
       - name: Install poetry
         shell: bash
-        run: pipx install poetry==2.4.3
+        run: pipx install poetry==2.5.2
 
       - name: Set up Python
         uses: actions/setup-python@v7
